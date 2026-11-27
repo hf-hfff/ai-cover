@@ -1,0 +1,53 @@
+{
+  "ratio": "3:4",
+  "layout": "A",
+  "topic": "code",
+  "palette_id": "bangeren-teal-amber",
+  "background": {
+    "mode": "paper",
+    "style": "sketch_scene",
+    "scene_desc": ""
+  },
+  "title_lines": [
+    {
+      "text": "Cursor 这样配",
+      "hook": "Cursor",
+      "style": "inline_pop"
+    },
+    {
+      "text": "写代码直接起飞",
+      "hook": "直接起飞",
+      "style": "full_pop"
+    }
+  ],
+  "hook_emphasis": "underline",
+  "subtitle": {
+    "text": "3个可直接抄的规则文件模板",
+    "highlight": "3个可直接抄",
+    "style": "banner"
+  },
+  "kicker": "",
+  "person": {
+    "mode": "ip",
+    "pose": "user",
+    "identity": "",
+    "outline": "POP",
+    "perspective": "eye_level",
+    "distortion": "normal",
+    "framing": "auto",
+    "keep": ""
+  },
+  "proof": {
+    "type": "flow",
+    "arrangement": "auto",
+    "steps": [
+      "写规则",
+      "AI生成",
+      "自动自检",
+      "一次跑通"
+    ]
+  },
+  "has_shot": false,
+  "decor": "",
+  "extra_color": ""
+}

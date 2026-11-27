@@ -1,0 +1,11 @@
+# 统一换行，避免 Windows 下拉出整文件 diff
+* text=auto eol=lf
+
+# 图片按二进制处理，不做换行转换
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+
+# 中文文件名在 GitHub 上正常显示
+*.md text eol=lf

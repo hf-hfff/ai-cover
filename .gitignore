@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 生成产物 / 临时文件
+out/
+.tmp_*
+prompt_*.md.orig
+*.log
+
+# 本地防撞脸历史（个人工作日志，不进公开仓库）
+references/used.json
+
+# 你自己的 IP 形象图 / 真人照（避免把本人照片误推到公开仓库）
+assets/persona/*
+!assets/persona/README.md
+!assets/persona/.gitkeep
+
+# 每期封面配置（按需跟踪，默认不提交）
+/cover_spec.json
+
+# OS / 编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
